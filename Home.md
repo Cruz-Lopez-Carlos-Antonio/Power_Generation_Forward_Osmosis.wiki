@@ -8,14 +8,9 @@
 
 To independently verify the analytical solution derived in the previous section, the governing Fredholm integro-differential equation is discretized using a finite-difference approach. The numerical formulation is developed directly from the original governing equation given in Eq. (\ref{eq:25}) subjected to the homogeneous Dirichlet boundary conditions $F(-1)=F(1)=0,$. The computational domain $[-1,1]$ is divided into $N+1$ equally spaced subintervals, defining the nodal coordinates
 
-
-
 $$
-
 Y_i=-1+ih,\qquad h=\frac{2}{N+1},
-
 \label{eq:fd_grid}
-
 $$
 
 
